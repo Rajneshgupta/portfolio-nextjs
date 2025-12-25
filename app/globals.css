@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Theme Colors */
+:root {
+  --color-primary: #1D4ED8;
+  /* Blue theme */
+  --color-primary-hover: #2563EB;
+  --color-background: #ffffff;
+  --color-foreground: #171717;
+
+  --font-sans: 'Open Sans', Arial, Helvetica, sans-serif;
+  --font-mono: 'Fira Code', monospace;
+}
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #0a0a0a;
+    --color-foreground: #ededed;
+    --color-primary: #3B82F6;
+    --color-primary-hover: #60A5FA;
+  }
+}
+
+/* Global Styles */
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 ,p{
+  font-family: var(--font-sans);
+}
+
+button, a {
+  font-family: var(--font-sans);
+  cursor: pointer;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-slideDown {
+  animation: slideDown 0.25s ease-out forwards;
+}
